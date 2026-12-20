@@ -15,12 +15,15 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I am a 2nd year indian bachelor student in Data Science and Business at Emlyon Business School and Ecole Centrale de Lyon, France.
+I am a 2nd year bachelor student in Data Science and Business at Emlyon Business School and Ecole Centrale de Lyon, France.
 I am a zealous pursuer for story telling- one of my favorites is the story hidden in data. And using that story to make informed decisions warms my heart. 
 
 Currently, I am building Machine Learning models 
 
-The tools I use are python and claude code (LOL) 
+The tools I use are Python (pandas, scikit-learn), HTML and Power BI. 
 
-To reach me, My linkedIn is : www.linkedin.com/in/arushi-arora01052007
+To reach me,
+
+My linkedIn is : www.linkedin.com/in/arushi-arora01052007
+
 Phone number/ Whatsapp : +33 7 43 54 82 40 
